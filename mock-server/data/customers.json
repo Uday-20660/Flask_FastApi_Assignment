@@ -1,0 +1,233 @@
+[
+  {
+    "customer_id": "C001",
+    "first_name": "John",
+    "last_name": "Smith",
+    "email": "john.smith@email.com",
+    "phone": "+1-555-0101",
+    "address": "123 Main St, New York, NY 10001",
+    "date_of_birth": "1985-03-15",
+    "account_balance": 5000.50,
+    "created_at": "2023-01-10T08:30:00"
+  },
+  {
+    "customer_id": "C002",
+    "first_name": "Mary",
+    "last_name": "Johnson",
+    "email": "mary.johnson@email.com",
+    "phone": "+1-555-0102",
+    "address": "456 Oak Ave, Los Angeles, CA 90001",
+    "date_of_birth": "1990-07-22",
+    "account_balance": 12500.75,
+    "created_at": "2023-02-14T10:45:00"
+  },
+  {
+    "customer_id": "C003",
+    "first_name": "Robert",
+    "last_name": "Williams",
+    "email": "robert.williams@email.com",
+    "phone": "+1-555-0103",
+    "address": "789 Pine Rd, Chicago, IL 60601",
+    "date_of_birth": "1988-11-30",
+    "account_balance": 8750.25,
+    "created_at": "2023-03-20T14:20:00"
+  },
+  {
+    "customer_id": "C004",
+    "first_name": "Patricia",
+    "last_name": "Brown",
+    "email": "patricia.brown@email.com",
+    "phone": "+1-555-0104",
+    "address": "321 Elm St, Houston, TX 77001",
+    "date_of_birth": "1992-05-18",
+    "account_balance": 15000.00,
+    "created_at": "2023-04-05T09:15:00"
+  },
+  {
+    "customer_id": "C005",
+    "first_name": "Michael",
+    "last_name": "Jones",
+    "email": "michael.jones@email.com",
+    "phone": "+1-555-0105",
+    "address": "654 Maple Dr, Phoenix, AZ 85001",
+    "date_of_birth": "1987-09-12",
+    "account_balance": 6300.80,
+    "created_at": "2023-05-12T11:30:00"
+  },
+  {
+    "customer_id": "C006",
+    "first_name": "Jennifer",
+    "last_name": "Garcia",
+    "email": "jennifer.garcia@email.com",
+    "phone": "+1-555-0106",
+    "address": "987 Cedar Ln, Philadelphia, PA 19101",
+    "date_of_birth": "1991-02-28",
+    "account_balance": 9200.45,
+    "created_at": "2023-06-18T15:45:00"
+  },
+  {
+    "customer_id": "C007",
+    "first_name": "William",
+    "last_name": "Martinez",
+    "email": "william.martinez@email.com",
+    "phone": "+1-555-0107",
+    "address": "147 Birch St, San Antonio, TX 78201",
+    "date_of_birth": "1984-12-05",
+    "account_balance": 11000.60,
+    "created_at": "2023-07-22T13:20:00"
+  },
+  {
+    "customer_id": "C008",
+    "first_name": "Linda",
+    "last_name": "Rodriguez",
+    "email": "linda.rodriguez@email.com",
+    "phone": "+1-555-0108",
+    "address": "258 Spruce Ave, San Diego, CA 92101",
+    "date_of_birth": "1993-04-19",
+    "account_balance": 7450.35,
+    "created_at": "2023-08-30T10:00:00"
+  },
+  {
+    "customer_id": "C009",
+    "first_name": "David",
+    "last_name": "Lee",
+    "email": "david.lee@email.com",
+    "phone": "+1-555-0109",
+    "address": "369 Willow Rd, Dallas, TX 75201",
+    "date_of_birth": "1986-08-14",
+    "account_balance": 13500.90,
+    "created_at": "2023-09-14T12:30:00"
+  },
+  {
+    "customer_id": "C010",
+    "first_name": "Barbara",
+    "last_name": "Harris",
+    "email": "barbara.harris@email.com",
+    "phone": "+1-555-0110",
+    "address": "741 Ash Ct, San Jose, CA 95101",
+    "date_of_birth": "1989-06-23",
+    "account_balance": 10200.15,
+    "created_at": "2023-10-05T14:45:00"
+  },
+  {
+    "customer_id": "C011",
+    "first_name": "Charles",
+    "last_name": "Clark",
+    "email": "charles.clark@email.com",
+    "phone": "+1-555-0111",
+    "address": "852 Poplar Ln, Austin, TX 73301",
+    "date_of_birth": "1983-01-10",
+    "account_balance": 8900.70,
+    "created_at": "2023-11-11T09:20:00"
+  },
+  {
+    "customer_id": "C012",
+    "first_name": "Susan",
+    "last_name": "Lewis",
+    "email": "susan.lewis@email.com",
+    "phone": "+1-555-0112",
+    "address": "963 Hickory Dr, Jacksonville, FL 32099",
+    "date_of_birth": "1994-03-27",
+    "account_balance": 5600.40,
+    "created_at": "2023-12-08T16:10:00"
+  },
+  {
+    "customer_id": "C013",
+    "first_name": "James",
+    "last_name": "Walker",
+    "email": "james.walker@email.com",
+    "phone": "+1-555-0113",
+    "address": "159 Sassafras St, Fort Worth, TX 76102",
+    "date_of_birth": "1987-10-31",
+    "account_balance": 12100.50,
+    "created_at": "2024-01-15T11:40:00"
+  },
+  {
+    "customer_id": "C014",
+    "first_name": "Carol",
+    "last_name": "Hall",
+    "email": "carol.hall@email.com",
+    "phone": "+1-555-0114",
+    "address": "246 Hickory Ave, Columbus, OH 43215",
+    "date_of_birth": "1991-09-05",
+    "account_balance": 7800.25,
+    "created_at": "2024-02-20T13:50:00"
+  },
+  {
+    "customer_id": "C015",
+    "first_name": "Christopher",
+    "last_name": "Allen",
+    "email": "christopher.allen@email.com",
+    "phone": "+1-555-0115",
+    "address": "357 Oak Ridge Rd, Charlotte, NC 28202",
+    "date_of_birth": "1982-07-18",
+    "account_balance": 14300.80,
+    "created_at": "2024-03-10T10:25:00"
+  },
+  {
+    "customer_id": "C016",
+    "first_name": "Nancy",
+    "last_name": "Young",
+    "email": "nancy.young@email.com",
+    "phone": "+1-555-0116",
+    "address": "468 Riverwood Ln, San Francisco, CA 94102",
+    "date_of_birth": "1988-05-12",
+    "account_balance": 9500.35,
+    "created_at": "2024-04-18T15:35:00"
+  },
+  {
+    "customer_id": "C017",
+    "first_name": "Daniel",
+    "last_name": "King",
+    "email": "daniel.king@email.com",
+    "phone": "+1-555-0117",
+    "address": "579 Pinewood Dr, Indianapolis, IN 46204",
+    "date_of_birth": "1990-02-28",
+    "account_balance": 6700.60,
+    "created_at": "2024-05-22T12:15:00"
+  },
+  {
+    "customer_id": "C018",
+    "first_name": "Karen",
+    "last_name": "Wright",
+    "email": "karen.wright@email.com",
+    "phone": "+1-555-0118",
+    "address": "680 Oakwood Ave, Seattle, WA 98101",
+    "date_of_birth": "1992-11-20",
+    "account_balance": 11500.45,
+    "created_at": "2024-06-30T14:40:00"
+  },
+  {
+    "customer_id": "C019",
+    "first_name": "Mark",
+    "last_name": "Lopez",
+    "email": "mark.lopez@email.com",
+    "phone": "+1-555-0119",
+    "address": "791 Cedarwood Ct, Denver, CO 80202",
+    "date_of_birth": "1985-04-09",
+    "account_balance": 8200.75,
+    "created_at": "2024-07-14T09:50:00"
+  },
+  {
+    "customer_id": "C020",
+    "first_name": "Sandra",
+    "last_name": "Hill",
+    "email": "sandra.hill@email.com",
+    "phone": "+1-555-0120",
+    "address": "802 Elmwood Ln, Boston, MA 02101",
+    "date_of_birth": "1989-12-14",
+    "account_balance": 13200.20,
+    "created_at": "2024-08-25T11:20:00"
+  },
+  {
+    "customer_id": "C021",
+    "first_name": "Paul",
+    "last_name": "Scott",
+    "email": "paul.scott@email.com",
+    "phone": "+1-555-0121",
+    "address": "913 Maplewood Dr, Nashville, TN 37201",
+    "date_of_birth": "1986-06-17",
+    "account_balance": 9800.90,
+    "created_at": "2024-09-11T16:25:00"
+  }
+]
